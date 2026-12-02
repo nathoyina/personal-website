@@ -10,7 +10,7 @@ export function OtherExperiments() {
   return (
     <section
       aria-labelledby="other-experiments-heading"
-      className="mx-auto max-w-6xl px-4 pb-4 pt-10 sm:px-6"
+      className="mx-auto max-w-6xl px-4 pb-4 pt-12 sm:px-6 md:pt-24"
     >
       <h2
         id="other-experiments-heading"

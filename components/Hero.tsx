@@ -13,7 +13,7 @@ export function Hero() {
   }
 
   return (
-    <section className="mx-auto max-w-6xl px-4 pb-6 pt-8 sm:px-6 md:pb-8 md:pt-10">
+    <section className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 md:pt-10">
       <Reveal>
         <p className="mb-2 text-sm text-muted">
           Product manager ·{" "}

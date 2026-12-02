@@ -2,7 +2,7 @@ import { Reveal } from "./Reveal";
 
 export function About() {
   return (
-    <section id="about" className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+    <section id="about" className="mx-auto max-w-6xl px-4 pb-8 pt-12 sm:px-6 md:pt-24">
       <Reveal>
         <div className="rounded-card bg-lavender px-6 py-12 shadow-soft sm:rounded-panel sm:px-12 sm:py-16 lg:rounded-sheet">
           <h2 className="section-heading mb-6 text-foreground">A bit about me</h2>
