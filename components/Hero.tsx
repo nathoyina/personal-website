@@ -18,7 +18,7 @@ export function Hero() {
         <p className="mb-2 text-sm text-muted">
           Product manager ·{" "}
           <span className="font-accent text-[1.5rem] leading-none text-foreground">
-            learning
+            builder
           </span>
         </p>
         <h1 className="display-heading max-w-4xl text-foreground">
