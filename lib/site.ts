@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Nat.Ho",
-  fullName: "Natalie Ho Yi Na",
+  fullName: "Nat.Ho",
   title: "Product Manager building AI-powered products",
   description:
     "Product manager passionate about ML and LLMs. Portfolio of live projects: Chinese conversation practice for PMs, halal food finder, visual maths, Perso Scout, Eat What, and more.",
@@ -9,7 +9,7 @@ export const siteConfig = {
   linkedin: "https://www.linkedin.com/in/natalie-ho-yi-na",
   github: "https://github.com/nathoyina",
   keywords: [
-    "Natalie Ho Yi Na",
+    "Nat.Ho",
     "product manager portfolio",
     "AI product manager",
     "LLM products",

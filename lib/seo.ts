@@ -5,7 +5,6 @@ export function personJsonLd() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: siteConfig.fullName,
-    givenName: "Natalie",
     jobTitle: "Product Manager",
     description: siteConfig.description,
     url: siteConfig.url,
