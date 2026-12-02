@@ -31,7 +31,7 @@ export default function Image() {
             margin: "0 0 24px 0",
           }}
         >
-          Product manager · learning
+          Product manager · builder
         </p>
         <p
           style={{
