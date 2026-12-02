@@ -31,7 +31,7 @@ export default function Image() {
             margin: "0 0 24px 0",
           }}
         >
-          Product manager · builder
+          Product manager · learning
         </p>
         <p
           style={{
@@ -43,7 +43,7 @@ export default function Image() {
             margin: 0,
           }}
         >
-          {siteConfig.name} — building AI-powered products
+          {siteConfig.name} — tools that make learning easier
         </p>
         <p
           style={{
@@ -55,8 +55,7 @@ export default function Image() {
             lineHeight: 1.4,
           }}
         >
-          Language tools, maps, maths apps & PM practice — all live, all open
-          source.
+          Started while tutoring at a volunteering centre in Singapore.
         </p>
       </div>
     ),

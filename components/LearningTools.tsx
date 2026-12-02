@@ -83,15 +83,15 @@ export function LearningTools() {
     <section
       id="projects"
       aria-labelledby="learning-tools-heading"
-      className="mx-auto max-w-6xl px-4 sm:px-6"
+      className="mx-auto max-w-6xl px-4 pt-12 sm:px-6 md:pt-24"
     >
       <h2 id="learning-tools-heading" className="section-heading text-foreground">
         Learning tools from real tutoring
       </h2>
       <p className="mt-2 max-w-2xl text-base leading-snug text-foreground">
-        For a kid I tutor at my volunteering centre.
+        For a kid I tutor at a volunteering centre in Singapore.
       </p>
-      <div className="mt-4">
+      <div className="mt-8 md:mt-10">
         <Carousel label="Learning tools from real tutoring">
           {projects.map((project, index) => (
             <LearningSlide key={project.slug} project={project} preload={index === 0} />

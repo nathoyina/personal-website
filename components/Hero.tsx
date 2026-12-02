@@ -13,30 +13,31 @@ export function Hero() {
   }
 
   return (
-    <section className="mx-auto max-w-6xl px-4 pb-6 pt-8 sm:px-6 md:pb-8 md:pt-10">
+    <section className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 md:pt-10">
       <Reveal>
         <p className="mb-2 text-sm text-muted">
           Product manager ·{" "}
           <span className="font-accent text-[1.5rem] leading-none text-foreground">
-            builder
+            learning
           </span>
         </p>
         <h1 className="display-heading max-w-4xl text-foreground">
-          Hi, I&apos;m Nat — I build things I{" "}
+          Hi, I&apos;m Nat — I build tools that make learning{" "}
           <span className="inline-block whitespace-nowrap">
             <span className="relative inline-block font-accent text-[1.2em] font-normal leading-none">
               <span
                 aria-hidden
                 className="absolute inset-x-[-0.06em] bottom-[0.12em] -z-10 h-[0.38em] rounded-full bg-peach"
               />
-              wish existed
+              easier
             </span>
             .
           </span>
         </h1>
         <p className="mt-4 max-w-xl text-base leading-relaxed text-foreground sm:text-lg">
-          Mostly products with ML and LLMs: language tools, maps, math apps,
-          and PM practice. All open source, all live.
+          It started with a kid I tutor at a volunteering centre in Singapore.
+          Fractions had no pictures, so I made visual maths, then number
+          practice, then sight words.
         </p>
         <button
           onClick={handleScrollToProjects}
