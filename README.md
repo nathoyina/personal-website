@@ -1,4 +1,4 @@
-# Natalie — Personal Website
+# Nat.Ho — Personal Website
 
 Product manager portfolio showcasing AI/ML-powered projects. Built with Next.js, optimized for demo clicks via loop engineering.
 

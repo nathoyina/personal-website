@@ -10,8 +10,8 @@ export function Header() {
   return (
     <header className="sticky top-3 z-30 mx-auto w-full max-w-6xl px-4 sm:top-5 sm:px-6">
       <div className="flex items-center justify-between gap-2 rounded-card bg-background px-3 py-2.5 shadow-soft sm:px-6 sm:py-3">
-        <a href="#" className="shrink-0 text-sm font-semibold tracking-tight text-foreground">
-          Natalie
+        <a href="#" className="shrink-0 whitespace-nowrap text-sm font-semibold tracking-tight text-foreground">
+          Nat.Ho
         </a>
         <nav className="flex items-center gap-0.5 text-sm sm:gap-1" aria-label="Site">
           <a href="#projects" className={navLink} aria-label="Projects">

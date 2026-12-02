@@ -22,7 +22,7 @@ export function Hero() {
           </span>
         </p>
         <h1 className="display-heading max-w-4xl text-foreground">
-          Hi, I&apos;m Natalie — I build things I{" "}
+          Hi, I&apos;m Nat — I build things I{" "}
           <span className="inline-block whitespace-nowrap">
             <span className="relative inline-block font-accent text-[1.2em] font-normal leading-none">
               <span

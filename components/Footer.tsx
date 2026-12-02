@@ -7,8 +7,8 @@ export function Footer() {
   return (
     <footer className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6">
       <div className="flex flex-col items-start justify-between gap-4 rounded-card bg-background px-6 py-8 shadow-soft sm:flex-row sm:items-center">
-        <p className="text-sm text-muted">© {new Date().getFullYear()} Natalie</p>
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+        <p className="text-sm text-muted">© {new Date().getFullYear()} Nat.Ho</p>
+        <div className="flex items-center gap-x-6 text-sm">
           <a
             href="https://www.linkedin.com/in/natalie-ho-yi-na"
             target="_blank"
@@ -25,7 +25,6 @@ export function Footer() {
           >
             GitHub
           </TrackableLink>
-          <span className="text-muted">Email — coming soon</span>
         </div>
       </div>
     </footer>
