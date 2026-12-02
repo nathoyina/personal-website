@@ -13,16 +13,16 @@ export function Hero() {
   }
 
   return (
-    <section className="mx-auto max-w-6xl px-4 pb-10 pt-12 sm:px-6 md:pb-16 md:pt-20">
+    <section className="mx-auto max-w-6xl px-4 pb-6 pt-8 sm:px-6 md:pb-8 md:pt-10">
       <Reveal>
-        <p className="mb-4 text-sm text-muted">
+        <p className="mb-2 text-sm text-muted">
           Product manager ·{" "}
-          <span className="font-accent text-[1.85rem] leading-none text-foreground">
+          <span className="font-accent text-[1.5rem] leading-none text-foreground">
             builder
           </span>
         </p>
         <h1 className="display-heading max-w-4xl text-foreground">
-          Hi, I&apos;m Natalie — I build things I{" "}
+          Hi, I&apos;m Nat — I build things I{" "}
           <span className="inline-block whitespace-nowrap">
             <span className="relative inline-block font-accent text-[1.2em] font-normal leading-none">
               <span
@@ -34,13 +34,13 @@ export function Hero() {
             .
           </span>
         </h1>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed text-foreground">
+        <p className="mt-4 max-w-xl text-base leading-relaxed text-foreground sm:text-lg">
           Mostly products with ML and LLMs: language tools, maps, math apps,
           and PM practice. All open source, all live.
         </p>
         <button
           onClick={handleScrollToProjects}
-          className="mt-8 inline-flex items-center gap-1 rounded-full bg-peach px-6 py-3 text-base font-medium text-foreground shadow-soft transition-transform hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+          className="mt-5 inline-flex items-center gap-1 rounded-full bg-peach px-6 py-3 text-base font-medium text-foreground shadow-soft transition-transform hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0"
         >
           See what I&apos;ve built ↓
         </button>

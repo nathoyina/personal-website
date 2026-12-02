@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Natalie",
+  name: "Nat.Ho",
   fullName: "Natalie Ho Yi Na",
   title: "Product Manager building AI-powered products",
   description:

@@ -1,4 +1,4 @@
-# Natalie — Personal Website
+# Nat.Ho — Personal Website
 
 Product manager portfolio showcasing AI/ML-powered projects. Built with Next.js, optimized for demo clicks via loop engineering.
 
@@ -23,7 +23,7 @@ npm run build
 
 ## Projects
 
-10 open-source projects with live demos — see [data/projects.ts](data/projects.ts) for the full list.
+9 open-source projects with live demos — see [data/projects.ts](data/projects.ts) for the full list. The tutoring tools are the featured carousel; the rest sit under Other experiments.
 
 ### Refresh project screenshots
 
@@ -31,7 +31,7 @@ npm run build
 npm run capture-screenshots
 ```
 
-Captures PNGs from live demo URLs into `public/projects/`. Projects without demos use SVG fallbacks.
+Captures PNGs from live demo URLs into `public/projects/`. Projects without a demo URL are skipped.
 
 ## Click optimization loop
 

@@ -12,6 +12,7 @@ interface TrackableLinkProps {
   className?: string;
   children: ReactNode;
   isDemo?: boolean;
+  ariaLabel?: string;
 }
 
 export function TrackableLink({
@@ -22,6 +23,7 @@ export function TrackableLink({
   className,
   children,
   isDemo = false,
+  ariaLabel,
 }: TrackableLinkProps) {
   const finalHref = isDemo && project ? buildDemoUrl(href, project) : href;
 
@@ -31,6 +33,7 @@ export function TrackableLink({
       target="_blank"
       rel="noopener noreferrer"
       className={className}
+      aria-label={ariaLabel}
       onClick={() => trackClick(event, { project, placement })}
     >
       {children}

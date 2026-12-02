@@ -3,24 +3,29 @@ import type { Project } from "@/data/projects";
 
 interface ProjectThumbnailProps {
   project: Project;
-  priority?: boolean;
+  preload?: boolean;
+  loading?: "eager" | "lazy";
+  sizes?: string;
   className?: string;
 }
 
 export function ProjectThumbnail({
   project,
-  priority = false,
+  preload = false,
+  loading,
+  sizes = "(min-width: 768px) 36rem, 100vw",
   className = "",
 }: ProjectThumbnailProps) {
   return (
-    <div className={`relative overflow-hidden rounded-card bg-lavender ${className}`}>
+    <div className={`relative overflow-hidden rounded-2xl bg-lavender ${className}`}>
       <Image
         src={project.imageUrl}
         alt={`Screenshot of ${project.title}`}
-        width={1200}
-        height={750}
-        priority={priority}
-        className="h-full w-full object-cover object-top"
+        fill
+        preload={preload}
+        loading={loading}
+        sizes={sizes}
+        className="object-cover object-top"
       />
     </div>
   );
