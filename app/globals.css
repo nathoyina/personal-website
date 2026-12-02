@@ -65,8 +65,8 @@ h6 {
 }
 
 .display-heading {
-  font-size: clamp(2.75rem, 1.4rem + 4.8vw, 6rem);
-  line-height: 1.08;
+  font-size: clamp(2rem, 1.2rem + 1.7vw, 3rem);
+  line-height: 1.15;
   letter-spacing: -0.025em;
   font-weight: 600;
   text-transform: none;
@@ -127,8 +127,28 @@ h6 {
   }
 }
 
+.carousel-track {
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-slide {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
+    scroll-behavior: auto;
+  }
+
+  .carousel-track {
     scroll-behavior: auto;
   }
 
