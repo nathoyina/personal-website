@@ -15,6 +15,8 @@ export interface Project {
   githubUrl: string;
   ctaText: string;
   imageUrl: string;
+  /** Button labels to click before the screenshot, for demos that open on a menu. */
+  captureSteps?: string[];
 }
 
 export const projects: Project[] = [
@@ -51,14 +53,108 @@ export const projects: Project[] = [
     title: "Sight word adventure",
     tagline: "English learning game for young readers",
     personalNote:
-      "Built a level-based sight word game for young learners I tutor — placement quiz, phonics, and progress synced across devices.",
-    tags: ["Education", "Kids", "Supabase"],
+      "Built a level-based sight word game for young learners I tutor — placement quiz, phonics games, and a one-minute word dash. No login needed.",
+    tags: ["Education", "Kids", "Phonics"],
     group: "learning",
     learningOrder: 3,
-    demoUrl: "https://learn-sight-words.vercel.app",
+    demoUrl: "https://learn-sight-words-local.vercel.app",
     githubUrl: "https://github.com/nathoyina/learn-sight-words",
     ctaText: "Try it →",
     imageUrl: "/projects/learn-sight-words.png",
+  },
+  {
+    slug: "pizza-rush",
+    title: "Pizza Rush",
+    tagline: "Run a pizza shop, practise money maths",
+    personalNote:
+      "Maths is the cash register and the kitchen here, never a worksheet. Count Singapore notes, give change, and split toppings, with no countdown and no game over.",
+    tags: ["Education", "Math", "Game"],
+    group: "learning",
+    learningOrder: 4,
+    demoUrl: "https://pizza-rush-one.vercel.app/pizza-rush/",
+    githubUrl: "https://github.com/nathoyina/pizza-rush",
+    ctaText: "Play it →",
+    imageUrl: "/projects/pizza-rush.png",
+  },
+  {
+    slug: "dewdrop-maths-quest",
+    title: "Dewdrop Island",
+    tagline: "Explore five islands, win maths battles",
+    personalNote:
+      "Singapore primary maths inside a pixel world. Walk up to a pet, answer questions to collect it, and spend your coins at the pet shop.",
+    tags: ["Education", "Math", "Game"],
+    group: "learning",
+    learningOrder: 5,
+    demoUrl: "https://dewdrop-maths-quest.vercel.app",
+    githubUrl: "https://github.com/nathoyina/dewdrop-maths-quest",
+    ctaText: "Play it →",
+    imageUrl: "/projects/dewdrop-maths-quest.png",
+  },
+  {
+    slug: "math-challenge",
+    title: "Math Rush",
+    tagline: "Race friends on quick maths",
+    personalNote:
+      "Up to five players race the same question, and faster correct answers score more. Practise solo, or switch to handwritten Chinese dictation.",
+    tags: ["Education", "Math", "Multiplayer"],
+    group: "learning",
+    learningOrder: 6,
+    demoUrl: "https://math-challenge-lime.vercel.app",
+    githubUrl: "https://github.com/nathoyina/math-challenge",
+    ctaText: "Play it →",
+    imageUrl: "/projects/math-challenge.png",
+    captureSteps: ["Math Rush", "Practice solo"],
+  },
+  {
+    slug: "hideout",
+    title: "Hideout",
+    tagline: "Online deduction game for 3 to 5 friends",
+    personalNote:
+      "Each player holds one private clue about where a creature dens. Ask, mark, and search a shared 3D map until one space is left. Inspired by Cryptid.",
+    tags: ["Game", "Multiplayer", "3D"],
+    group: "experiment",
+    demoUrl: "https://hideout-xi.vercel.app",
+    githubUrl: "https://github.com/nathoyina/hideout",
+    ctaText: "Play it →",
+    imageUrl: "/projects/hideout.png",
+  },
+  {
+    slug: "exit-lah",
+    title: "Exit Lah!",
+    tagline: "Find the right MRT exit, then practise the walk in 3D",
+    personalNote:
+      "Search a place in Singapore, get the nearest MRT or LRT exit, and walk it in 3D at seven stations, from Orchard to Jurong East.",
+    tags: ["Singapore", "Maps", "3D"],
+    group: "experiment",
+    demoUrl: "https://exit-lah.vercel.app",
+    githubUrl: "https://github.com/nathoyina/exit-lah",
+    ctaText: "Try it →",
+    imageUrl: "/projects/exit-lah.png",
+  },
+  {
+    slug: "learning-powerup-kit",
+    title: "Learning Power-up Kit",
+    tagline: "SDK that adds primary maths questions to any web game",
+    personalNote:
+      "The game asks for a question at an exciting moment, and a correct answer earns a power-up. Published on npm, with an MCP server for coding agents.",
+    tags: ["SDK", "Education", "MCP"],
+    group: "experiment",
+    githubUrl: "https://github.com/nathoyina/learning-powerup-kit",
+    ctaText: "Try it →",
+    imageUrl: "/projects/learning-powerup-kit.png",
+  },
+  {
+    slug: "habit-diary",
+    title: "drift",
+    tagline: "A habit diary that starts with the life you want",
+    personalNote:
+      "Reflect on life goals first, turn them into a few weekly habits, then close each week with photos and notes. Everything stays in the browser.",
+    tags: ["Habits", "Wellness", "Local-first"],
+    group: "experiment",
+    demoUrl: "https://habit-diary-nine.vercel.app",
+    githubUrl: "https://github.com/nathoyina/habit-diary",
+    ctaText: "Try it →",
+    imageUrl: "/projects/habit-diary.png",
   },
   {
     slug: "learn-chinese",
@@ -128,12 +224,12 @@ export const projects: Project[] = [
   {
     slug: "eat-what",
     title: "Eat what",
-    tagline: "Spin your next makan",
+    tagline: "A curry puff picks three makan spots near you",
     personalNote:
-      "The group chat never picks a restaurant. Pick your area, filter by price and cuisine, spin the wheel, and let a pun settle dinner.",
+      "The group chat never picks a restaurant. Pick your area, filter by price and cuisine, and let Puffy the curry puff deal three real spots to swipe through.",
     tags: ["Singapore", "Maps", "Fun"],
     group: "experiment",
-    demoUrl: "https://eat-what-smoky.vercel.app",
+    demoUrl: "https://eat-what-sg.vercel.app",
     githubUrl: "https://github.com/nathoyina/eat-what",
     ctaText: "Try it →",
     imageUrl: "/projects/eat-what.png",
