@@ -23,7 +23,7 @@ npm run build
 
 ## Projects
 
-9 open-source projects with live demos — see [data/projects.ts](data/projects.ts) for the full list. The tutoring tools are the featured carousel; the rest sit under Other experiments.
+16 open-source projects, all but one with a live demo — see [data/projects.ts](data/projects.ts) for the full list. The tutoring tools are the featured carousel; the rest sit under Other experiments.
 
 ### Refresh project screenshots
 
@@ -31,7 +31,13 @@ npm run build
 npm run capture-screenshots
 ```
 
-Captures PNGs from live demo URLs into `public/projects/`. Projects without a demo URL are skipped.
+Captures PNGs from live demo URLs into `public/projects/`. Projects without a demo URL are skipped. To refresh only some projects, pass their slugs:
+
+```bash
+npm run capture-screenshots -- eat-what pizza-rush
+```
+
+If a demo opens on a menu, set `captureSteps` in `data/projects.ts` to the button labels to click first.
 
 ## Click optimization loop
 
