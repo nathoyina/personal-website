@@ -9,6 +9,7 @@ Human layout calls. Not a triage run — do not treat this section as Analytics 
 
 - 2026-12-02 — Featured work is a carousel of tutoring tools, in order: P6 visual maths (`foundation-p6-math`), Number builders (`p1-math-foundations`), Sight word adventure (`learn-sight-words`). Chinese conversation practice, Halal food finder SG, DramaK companion, PM learning OS, Perso scout, and Eat what are a compact "Other experiments" list (click placement stays `grid`). Classroom slides (`teaching-lesson-plan`) was removed from the page and from `data/projects.ts`. Do not recommend restoring it or the old spotlight cards.
 - 2026-12-31 — Added the December builds. The carousel keeps its first three slides, then adds Pizza Rush (`pizza-rush`), Dewdrop Island (`dewdrop-maths-quest`), and Math Rush (`math-challenge`). Other experiments now opens with Hideout, Exit Lah!, Learning Power-up Kit (code only, no demo), and drift. Sight word adventure links to its no-login version, so its demo clicks before and after this date go to different sites.
+- 2026-12-31 — Both sections now list newest projects first, sorted by `createdAt` in `data/projects.ts`. This replaces the fixed carousel order in the two entries above. The carousel opens with Dewdrop Island.
 
 ## High Priority (experiments to run)
 

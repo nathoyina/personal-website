@@ -9,8 +9,8 @@ export interface Project {
   personalNote: string;
   tags: string[];
   group: ProjectGroup;
-  /** Order inside the tutoring-tools carousel. */
-  learningOrder?: number;
+  /** When the GitHub repo was created (ISO 8601, UTC). Each section lists newest first. */
+  createdAt: string;
   demoUrl?: string;
   githubUrl: string;
   ctaText: string;
@@ -28,7 +28,7 @@ export const projects: Project[] = [
       "A kid I tutor at my volunteering centre was drilling fractions without seeing them. Every question now has a visual model.",
     tags: ["Education", "Math", "Singapore"],
     group: "learning",
-    learningOrder: 1,
+    createdAt: "2026-05-10T02:27:18Z",
     demoUrl: "https://foundation-p6-math.vercel.app",
     githubUrl: "https://github.com/nathoyina/foundation-p6-math",
     ctaText: "Try it →",
@@ -42,7 +42,7 @@ export const projects: Project[] = [
       "After P6 visual maths, I went younger — digit boxes for renaming tens and ones, streak bonuses, and 10-question sets that feel like a game.",
     tags: ["Education", "Math", "Singapore"],
     group: "learning",
-    learningOrder: 2,
+    createdAt: "2026-07-26T02:38:40Z",
     demoUrl: "https://p1-math-foundations.vercel.app",
     githubUrl: "https://github.com/nathoyina/p1-math-foundations",
     ctaText: "Try it →",
@@ -56,7 +56,7 @@ export const projects: Project[] = [
       "Built a level-based sight word game for young learners I tutor — placement quiz, phonics games, and a one-minute word dash. No login needed.",
     tags: ["Education", "Kids", "Phonics"],
     group: "learning",
-    learningOrder: 3,
+    createdAt: "2026-05-01T03:20:44Z",
     demoUrl: "https://learn-sight-words-local.vercel.app",
     githubUrl: "https://github.com/nathoyina/learn-sight-words",
     ctaText: "Try it →",
@@ -70,7 +70,7 @@ export const projects: Project[] = [
       "Maths is the cash register and the kitchen here, never a worksheet. Count Singapore notes, give change, and split toppings, with no countdown and no game over.",
     tags: ["Education", "Math", "Game"],
     group: "learning",
-    learningOrder: 4,
+    createdAt: "2026-12-24T06:14:38Z",
     demoUrl: "https://pizza-rush-one.vercel.app/pizza-rush/",
     githubUrl: "https://github.com/nathoyina/pizza-rush",
     ctaText: "Play it →",
@@ -84,7 +84,7 @@ export const projects: Project[] = [
       "Singapore primary maths inside a pixel world. Walk up to a pet, answer questions to collect it, and spend your coins at the pet shop.",
     tags: ["Education", "Math", "Game"],
     group: "learning",
-    learningOrder: 5,
+    createdAt: "2026-12-27T08:10:00Z",
     demoUrl: "https://dewdrop-maths-quest.vercel.app",
     githubUrl: "https://github.com/nathoyina/dewdrop-maths-quest",
     ctaText: "Play it →",
@@ -98,7 +98,7 @@ export const projects: Project[] = [
       "Up to five players race the same question, and faster correct answers score more. Practise solo, or switch to handwritten Chinese dictation.",
     tags: ["Education", "Math", "Multiplayer"],
     group: "learning",
-    learningOrder: 6,
+    createdAt: "2026-12-24T09:50:27Z",
     demoUrl: "https://math-challenge-lime.vercel.app",
     githubUrl: "https://github.com/nathoyina/math-challenge",
     ctaText: "Play it →",
@@ -113,6 +113,7 @@ export const projects: Project[] = [
       "Each player holds one private clue about where a creature dens. Ask, mark, and search a shared 3D map until one space is left. Inspired by Cryptid.",
     tags: ["Game", "Multiplayer", "3D"],
     group: "experiment",
+    createdAt: "2026-12-31T01:33:39Z",
     demoUrl: "https://hideout-xi.vercel.app",
     githubUrl: "https://github.com/nathoyina/hideout",
     ctaText: "Play it →",
@@ -126,6 +127,7 @@ export const projects: Project[] = [
       "Search a place in Singapore, get the nearest MRT or LRT exit, and walk it in 3D at seven stations, from Orchard to Jurong East.",
     tags: ["Singapore", "Maps", "3D"],
     group: "experiment",
+    createdAt: "2026-12-28T01:12:19Z",
     demoUrl: "https://exit-lah.vercel.app",
     githubUrl: "https://github.com/nathoyina/exit-lah",
     ctaText: "Try it →",
@@ -139,6 +141,7 @@ export const projects: Project[] = [
       "The game asks for a question at an exciting moment, and a correct answer earns a power-up. Published on npm, with an MCP server for coding agents.",
     tags: ["SDK", "Education", "MCP"],
     group: "experiment",
+    createdAt: "2026-12-29T05:41:52Z",
     githubUrl: "https://github.com/nathoyina/learning-powerup-kit",
     ctaText: "Try it →",
     imageUrl: "/projects/learning-powerup-kit.png",
@@ -151,6 +154,7 @@ export const projects: Project[] = [
       "Reflect on life goals first, turn them into a few weekly habits, then close each week with photos and notes. Everything stays in the browser.",
     tags: ["Habits", "Wellness", "Local-first"],
     group: "experiment",
+    createdAt: "2026-12-23T01:39:57Z",
     demoUrl: "https://habit-diary-nine.vercel.app",
     githubUrl: "https://github.com/nathoyina/habit-diary",
     ctaText: "Try it →",
@@ -164,6 +168,7 @@ export const projects: Project[] = [
       "I kept fumbling through sprint planning in Mandarin. So I built the practice app I wished existed.",
     tags: ["TTS", "Education", "PM tools"],
     group: "experiment",
+    createdAt: "2026-02-14T07:13:10Z",
     demoUrl: "https://learn-chinese-peach.vercel.app",
     githubUrl: "https://github.com/nathoyina/learn-chinese",
     ctaText: "Try it →",
@@ -177,6 +182,7 @@ export const projects: Project[] = [
       "Finding halal food in SG shouldn't mean checking 5 different lists. I scraped 4,500+ MUIS certs onto one map.",
     tags: ["Data", "Maps", "Singapore"],
     group: "experiment",
+    createdAt: "2026-04-12T09:59:43Z",
     demoUrl: "https://search-halal-food.vercel.app",
     githubUrl: "https://github.com/nathoyina/search-halal-food",
     ctaText: "Try it →",
@@ -190,6 +196,7 @@ export const projects: Project[] = [
       "Subtitles teach you the plot, not the language. Gemini breaks down slang, honorifics, and grammar from any line.",
     tags: ["LLM", "Gemini", "Education"],
     group: "experiment",
+    createdAt: "2026-03-15T07:25:42Z",
     demoUrl: "https://k-drama-learn.vercel.app",
     githubUrl: "https://github.com/nathoyina/KDrama-Learn",
     ctaText: "Try it →",
@@ -203,6 +210,7 @@ export const projects: Project[] = [
       "PM skills need deliberate practice, not another roadmap tool. I built a local-first cockpit for drills and reflection.",
     tags: ["PM tools", "Learning", "Local-first"],
     group: "experiment",
+    createdAt: "2026-06-27T02:32:19Z",
     demoUrl: "https://pmos-xi.vercel.app",
     githubUrl: "https://github.com/nathoyina/pmos",
     ctaText: "Try it →",
@@ -216,6 +224,7 @@ export const projects: Project[] = [
       "Personalization PMs need signal, not another newsletter. This agent finds company conference talks on YouTube, ranks them, and writes structured briefs.",
     tags: ["Agents", "LLM", "PM tools"],
     group: "experiment",
+    createdAt: "2026-07-26T02:37:39Z",
     demoUrl: "https://agent-building.vercel.app",
     githubUrl: "https://github.com/nathoyina/agent-building",
     ctaText: "Try it →",
@@ -229,6 +238,7 @@ export const projects: Project[] = [
       "The group chat never picks a restaurant. Pick your area, filter by price and cuisine, and let Puffy the curry puff deal three real spots to swipe through.",
     tags: ["Singapore", "Maps", "Fun"],
     group: "experiment",
+    createdAt: "2026-08-02T07:49:09Z",
     demoUrl: "https://eat-what-sg.vercel.app",
     githubUrl: "https://github.com/nathoyina/eat-what",
     ctaText: "Try it →",
@@ -236,12 +246,16 @@ export const projects: Project[] = [
   },
 ];
 
-export function getLearningProjects(): Project[] {
+function newestFirst(group: ProjectGroup): Project[] {
   return projects
-    .filter((project) => project.group === "learning")
-    .sort((a, b) => (a.learningOrder ?? 99) - (b.learningOrder ?? 99));
+    .filter((project) => project.group === group)
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+}
+
+export function getLearningProjects(): Project[] {
+  return newestFirst("learning");
 }
 
 export function getExperimentProjects(): Project[] {
-  return projects.filter((project) => project.group === "experiment");
+  return newestFirst("experiment");
 }
