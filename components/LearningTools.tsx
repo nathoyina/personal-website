@@ -89,7 +89,7 @@ export function LearningTools() {
         Learning tools from real tutoring
       </h2>
       <p className="mt-2 max-w-2xl text-base leading-snug text-foreground">
-        For a kid I tutor at a volunteering centre in Singapore.
+        It started with a kid I tutor at a volunteering centre in Singapore.
       </p>
       <div className="mt-8 md:mt-10">
         <Carousel label="Learning tools from real tutoring">

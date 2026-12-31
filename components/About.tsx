@@ -19,6 +19,11 @@ export function About() {
               columns. Sight word adventure is the English game I made for the
               young learners I tutor.
             </p>
+            <p>
+              Lately the practice looks more like play. Pizza Rush turns money
+              maths into a shop, Dewdrop Island hides it in a pixel world, and
+              Math Rush makes it a race.
+            </p>
             <p>They&apos;re live, and the code is on GitHub.</p>
           </div>
         </div>
