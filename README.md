@@ -23,7 +23,7 @@ npm run build
 
 ## Projects
 
-16 open-source projects, all but one with a live demo — see [data/projects.ts](data/projects.ts) for the full list. The tutoring tools are the featured carousel; the rest sit under Other experiments.
+16 open-source projects, all but one with a live demo — see [data/projects.ts](data/projects.ts) for the full list. The tutoring tools are the featured carousel; the rest sit under Other experiments. Both sections sort by `createdAt`, newest first.
 
 ### Refresh project screenshots
 
